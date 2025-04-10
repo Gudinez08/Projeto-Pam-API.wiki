@@ -1,4 +1,4 @@
-**# Print da classe drama criada no drama.dart (arquivo direcionado a ela).**
+# ** Print da classe drama criada no drama.dart (arquivo direcionado a ela).**
 
 1) Nela, declaramos 4 atributos: titulo, ano, descricao e diretor. Atribuimos seus tipos de dados, sendo o ano como int e os outros 3 como string.
 Após isso, usamos o "Drama.v(this.titulo, this.ano, this.descricao, this.diretor);" para referenciar os dados da classe.
