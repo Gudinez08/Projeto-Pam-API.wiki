@@ -6,4 +6,11 @@
 
 ![Captura de tela 2025-04-10 090805](https://github.com/user-attachments/assets/70db5e5c-2113-49ec-a8c5-c222e0907157)
 
+Já o segundo print corresponde a forma que implementamos a lista na página
+
+Criamos um listbuilder com a extensão correspondente a quantidade de itens presentes na lista.
+
+Então fazemos que retornem cards que apresentarão todos os objetos presentes no json. Para fazer que os dados apareçam, colocamos title: Text(filme["titulo"]), que faz que o título tenha o valor do atributo "titulo" presente na lista filmes, fazemos o mesmo com a parte do ano, descrição e diretor.
+
+![Captura de tela 2025-04-10 090816](https://github.com/user-attachments/assets/8a1ac17e-1ef3-42b2-b47c-0442544e6364)
 
